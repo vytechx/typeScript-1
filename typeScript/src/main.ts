@@ -1,5 +1,5 @@
-const {add, subtract} = require('./math');
-const {capitalize, logMessage} = require('./utils');
+import { add, subtract } from "./math";
+import { capitalize, logMessage } from "./utils";
 
 // Example usage of math functions
 const sum = add(10, 5);

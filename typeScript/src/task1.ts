@@ -15,8 +15,8 @@ function sumN(...numbers: number[]):number{
     return sum;
 }
 
-console.log(rectArea(5, 10)); // 50
-console.log(sumN(1, 2, 3, 4, 5)); // 15
+console.log(rectArea(5, 10)); 
+console.log(sumN(1, 2, 3, 4, 5));
 
 enum DaysOfWeek {
     Sunday,
